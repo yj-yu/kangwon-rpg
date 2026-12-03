@@ -229,3 +229,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["300번 청춘노선", "Bus 300 C
   ["back", "강원대후문", "Back Gate", null, [-52, -622], 3.5],
   ["hosp", "강원대학병원", "Kangwon National University Hospital", null, [-156, -833], 3.5]
 ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["닭갈비", "Spicy stir-fried chicken", "🍗", 1.17, 140], ["막국수", "Buckwheat noodles", "🍜", 1.18, 100]];
