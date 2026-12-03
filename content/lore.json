@@ -95,5 +95,134 @@
    "t": "기숙사 식당 메뉴 사진 찍어서 단톡방에 올리는 게 제 일이에요.",
    "en": "Posting the dorm cafeteria menu to the group chat is my job."
   }
+ ],
+ "seasons": [
+  {
+   "id": "term",
+   "months": [
+    3,
+    9
+   ],
+   "icon": "⚽",
+   "t": "개강과 KNU컵",
+   "en": "New term and the KNU Cup",
+   "hint": "체육관 가서 단과대학 팀 연습 구경하기",
+   "hintEn": "Watch the college teams practice at the gym",
+   "rx": "강원대학교 체육관|백령 스포츠센터",
+   "xp": 50,
+   "say": "학기 시작하면 KNU컵 응원 연습 소리부터 들려요.",
+   "sayEn": "Once the semester starts, the first thing you hear is KNU Cup cheer practice."
+  },
+  {
+   "id": "bloom",
+   "months": [
+    4
+   ],
+   "icon": "🌸",
+   "t": "연적지 벚꽃",
+   "en": "Cherry blossoms at Yeonjeokji",
+   "hint": "연적지 벚꽃 보고 인문대 강의실로 가기",
+   "hintEn": "Enjoy the Yeonjeokji blossoms on your way to the Humanities building",
+   "rx": "인문대학 [123]호관",
+   "xp": 50,
+   "say": "춘천은 벚꽃이 좀 늦게 와요. 그래서 더 반가워요.",
+   "sayEn": "Cherry blossoms come a bit late to Chuncheon. That makes them sweeter."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "강의동 빈 강의실에서 스터디 모이기",
+   "hintEn": "Meet your study group in an empty lecture room",
+   "kind": "lecture",
+   "xp": 60,
+   "say": "중간고사 아침엔 안개 때문에 건물보다 시험이 더 잘 안 보여요.",
+   "sayEn": "On midterm mornings, the fog hides the buildings, and the exam is even blurrier."
+  },
+  {
+   "id": "fest",
+   "months": [
+    5
+   ],
+   "icon": "🎉",
+   "t": "대동제와 백령체전",
+   "en": "Daedongje and the Baekryeong Games",
+   "hint": "백령아트센터 앞 무대 쪽으로 가 보기",
+   "hintEn": "Head toward the stage by Baekryeong Art Center",
+   "rx": "백령아트센터",
+   "xp": 70,
+   "say": "5월엔 낮엔 체전, 밤엔 공연이라 하루가 짧아요.",
+   "sayEn": "May means sports by day and concerts by night. The days are too short."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "도서관 창가 자리 하나 사수하기",
+   "hintEn": "Defend a window seat at the library",
+   "kind": "library",
+   "xp": 70,
+   "say": "6월 14일 개교기념일 케이크 사진이 올라오면 곧 기말이라는 뜻이에요.",
+   "sayEn": "When the June 14 Founding Day cake photos go up, finals are right around the corner."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "☀️",
+   "t": "여름방학",
+   "en": "Summer break",
+   "hint": "기숙사 식당에서 방학 메뉴 확인하기",
+   "hintEn": "Check the break menu at the dorm cafeteria",
+   "rx": "제1기숙식당",
+   "xp": 40,
+   "say": "여름 산림대 쪽 숲길은 에어컨 없이도 시원해요.",
+   "sayEn": "In summer the forest path by the Forestry college is cool without any AC."
+  },
+  {
+   "id": "leaves",
+   "months": [
+    10,
+    11
+   ],
+   "icon": "🍁",
+   "t": "산림대 단풍",
+   "en": "Autumn colors at the Forestry college",
+   "hint": "산림대 구름다리 건너며 단풍 내려다보기",
+   "hintEn": "Cross the Forestry sky bridge and look down at the leaves",
+   "rx": "산림대",
+   "xp": 50,
+   "say": "가을 구름다리 위에서 찍으면 아무렇게나 찍어도 엽서가 돼요.",
+   "sayEn": "Any photo from the sky bridge in autumn turns into a postcard."
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "icon": "❄️",
+   "t": "춘천의 겨울",
+   "en": "Chuncheon winter",
+   "hint": "학교 식당에서 몸 녹이고 졸업 가운 행렬 보기",
+   "hintEn": "Warm up in a campus cafeteria and watch the gown parade",
+   "kind": "food",
+   "xp": 50,
+   "say": "춘천 겨울엔 졸업 사진 찍을 때도 패딩은 가운 밑에 입어요.",
+   "sayEn": "In a Chuncheon winter, your padded coat goes under the graduation gown."
+  }
  ]
 }
