@@ -1,0 +1,99 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "봄에 연적지 벚꽃 필 때는 동네 분들도 사진 찍으러 많이 오세요.",
+   "en": "When the cherry blossoms bloom at Yeonjeokji, lots of locals come for photos."
+  },
+  {
+   "t": "연적지 산책로 한 바퀴가 제 공강 루틴이에요.",
+   "en": "A lap of the Yeonjeokji path is my free-period routine."
+  },
+  {
+   "t": "춘천 아침 안개는 진짜 짙어요. 건물이 안 보일 때도 있어요.",
+   "en": "Chuncheon morning fog is really thick. Sometimes the buildings vanish."
+  },
+  {
+   "t": "겨울 춘천은 꽤 추워요. 목도리 없이 나오면 후회해요.",
+   "en": "Chuncheon winters are cold. Leave your scarf and you'll regret it."
+  },
+  {
+   "t": "마스코트 곰두리는 파란 곰이에요. 굿즈가 은근 귀여워요.",
+   "en": "The mascot Gomduri is a blue bear. The merch is quietly cute."
+  },
+  {
+   "t": "교훈이 실사구시래요. 오늘은 실험 결과로 진리를 찾아야 해요.",
+   "en": "The motto means seeking truth from facts. Today I need my experiment to deliver."
+  },
+  {
+   "t": "KNU컵 결승은 응원이 엄청나요. 족구도 진지해요.",
+   "en": "The KNU Cup final has huge cheering. Even jokgu gets serious."
+  },
+  {
+   "t": "5월 대동제랑 백령체전 때는 캠퍼스가 하루 종일 들썩여요.",
+   "en": "During Daedongje and the Baengnyeong sports meet, the campus buzzes all day."
+  },
+  {
+   "t": "올해부터 캠퍼스가 넷이래요. 강릉 친구가 갑자기 동문이 됐어요.",
+   "en": "We have four campuses now. My friend in Gangneung suddenly became a schoolmate."
+  },
+  {
+   "t": "시험 끝나면 친구들이랑 닭갈비 먹으러 가는 게 국룰이에요.",
+   "en": "After exams, dakgalbi with friends is basically the rule."
+  },
+  {
+   "t": "산림대 쪽 길은 나무가 우거져서 여름에도 시원해요.",
+   "en": "The forestry college path is so leafy it stays cool even in summer."
+  },
+  {
+   "t": "1947년 농업대학으로 시작했대요. 생각보다 역사가 길어요.",
+   "en": "It started as an agricultural college in 1947. Longer history than I thought."
+  },
+  {
+   "t": "가을엔 캠퍼스 단풍이 예뻐서 수업 가는 길에 자꾸 멈춰요.",
+   "en": "Autumn leaves on campus are so pretty I keep stopping on the way to class."
+  }
+ ],
+ "near": [
+  {
+   "rx": "중앙도서관|미래도서관",
+   "t": "도서관 창가 자리 잡으면 하루가 성공한 거예요.",
+   "en": "Get a window seat at the library and the day is already a win."
+  },
+  {
+   "rx": "백령아트센터",
+   "t": "백령아트센터는 1,600석이래요. 강원에서 제일 큰 공연장이라던데요.",
+   "en": "Baengnyeong Art Center seats 1,600. They say it's the biggest in Gangwon."
+  },
+  {
+   "rx": "중앙박물관",
+   "t": "중앙박물관 유물이 만 점 넘게 있대요. 하루에 다 못 봐요.",
+   "en": "The Central Museum holds over ten thousand artifacts. Too many for one day."
+  },
+  {
+   "rx": "대학본부",
+   "t": "대학본부 앞은 통합 뒤로 회의하러 온 사람들로 더 바빠진 것 같아요.",
+   "en": "The University Headquarters seems busier since the merger, with people in for meetings."
+  },
+  {
+   "rx": "산림대 구름다리",
+   "t": "이 구름다리에서 내려다보는 숲길이 사진 맛집이에요.",
+   "en": "The forest path seen from this footbridge is a great photo spot."
+  },
+  {
+   "rx": "산림대정자",
+   "t": "산림대 정자에 앉으면 바람 소리밖에 안 들려요.",
+   "en": "At the forestry pavilion, all you hear is the wind."
+  },
+  {
+   "rx": "체육관|스포츠센터",
+   "t": "KNU컵 시즌엔 체육관 예약이 하늘의 별 따기예요.",
+   "en": "During KNU Cup season, booking the gym is nearly impossible."
+  },
+  {
+   "rx": "이룸관|다온관|새롬관|율곡관|퇴계관|다산관",
+   "t": "기숙사 식당 메뉴 사진 찍어서 단톡방에 올리는 게 제 일이에요.",
+   "en": "Posting the dorm cafeteria menu to the group chat is my job."
+  }
+ ]
+}
