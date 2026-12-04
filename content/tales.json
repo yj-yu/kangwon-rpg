@@ -141,5 +141,141 @@
   {"id": "cup", "icon": "🏆", "n": "KNU컵 메달", "d": "단과대학 대항 KNU컵 메달. 종목이 뭐든 결승전 응원은 뜨겁다.", "at": {"spot": "field", "area": "^대운동장$"}, "en": {"n": "KNU Cup medal", "d": "A medal from the inter college KNU Cup. Whatever the sport, the final gets loud."}},
   {"id": "ticket", "icon": "🎬", "n": "백령시네마 표", "d": "도서관 안 영화관 표. 공부는 다음 편에.", "at": {"near": "^중앙도서관$"}, "en": {"n": "Baengnyeong Cinema ticket", "d": "A ticket for the cinema inside the library. Studying continues in the sequel."}},
   {"id": "bus300", "icon": "🚌", "n": "청춘노선 버스표", "d": "정문과 시내를 잇는 300번 청춘노선 버스표.", "at": {"spot": "gate", "c": [-522, 29]}, "en": {"n": "Cheongchun line ticket", "d": "A ticket for Bus 300, the Cheongchun line between the main gate and downtown."}}
+ ],
+ "folks": [
+  {
+   "id": "lily_neighbor",
+   "icon": "🪷",
+   "n": "연적지 수련 보는 주민",
+   "role": "철마다 연적지 사진을 찍으러 오는 효자동 주민",
+   "at": {
+    "area": "^연적지$",
+    "spot": "pond"
+   },
+   "trail": "yeonjeok",
+   "find": "waterlily",
+   "lines": [
+    "봄엔 벚꽃, 초여름엔 수련. 나는 철마다 이 연못 사진을 찍어요.",
+    "연적은 벼루에 물 따르는 작은 그릇이래요. 연못 이름이 참 점잖지요.",
+    "위쪽엔 하얀 수련, 아래쪽엔 붉은 수련이 펴요. 겨울엔 얼음 위로 눈이 쌓이고.",
+    "등나무 그늘에서 쉬었다가 수련길 한 바퀴 돌아 봐요. 하얀 꽃 한 송이 떠 있을 거예요."
+   ],
+   "en": {
+    "n": "Neighbor watching the water lilies",
+    "role": "A Hyoja-dong resident who photographs Yeonjeokji every season",
+    "lines": [
+     "Cherry blossoms in spring, water lilies in early summer. I photograph this pond every season.",
+     "A yeonjeok is the little vessel that pours water onto an inkstone. Such a dignified name for a pond.",
+     "White lilies bloom in the upper pond, red ones in the lower. In winter, snow piles on the ice.",
+     "Rest under the wisteria, then walk the lily path. There should be a white blossom floating."
+    ]
+   }
+  },
+  {
+   "id": "baekrok_fresh",
+   "icon": "🥢",
+   "n": "백록관 지갑 지킴이 새내기",
+   "role": "백록관 학식으로 식비를 아끼는 1학년",
+   "at": {
+    "near": "^백록관$"
+   },
+   "trail": "yeonjeok",
+   "find": "tray",
+   "lines": [
+    "밖에서 먹는 값 절반쯤이면 한 끼가 돼요. 제 지갑이 백록관을 좋아해요.",
+    "시험 끝나는 날만 닭갈비 먹으러 나가요. 그날까지는 여기서 버텨요.",
+    "식판 하나 남는 거 봤어요. 기념품으로 가져가도 아무도 모를 거예요. 아마도요."
+   ],
+   "en": {
+    "n": "Baengnok Hall budget freshman",
+    "role": "A freshman saving on food at the Baengnok Hall cafeteria",
+    "lines": [
+     "A meal here costs about half what it does outside. My wallet loves Baengnok Hall.",
+     "I only go out for dakgalbi on the day exams end. Until then, I hold out here.",
+     "I saw a spare tray. Take it as a souvenir and nobody will notice. Probably."
+    ]
+   }
+  },
+  {
+   "id": "forest_student",
+   "icon": "🌲",
+   "n": "산림대 숲길 지킴이",
+   "role": "학술림 실습을 다니는 산림대 3학년",
+   "at": {
+    "near": "^산림대1호관$"
+   },
+   "trail": "forest",
+   "find": "pinecone",
+   "lines": [
+    "우리 대학이 나라에 하나뿐인 임업 단과대학이야. 1982년 임과대학으로 시작했대.",
+    "그래서 캠퍼스 동쪽은 나무가 빽빽해. 여름에도 이 길은 시원하고.",
+    "구름다리 올라가서 숲길 내려다봐. 사진 명소라 줄 설 때도 있어.",
+    "솔방울 하나 주워 가. 숲의 대학 기념품으로 이만한 게 없어."
+   ],
+   "en": {
+    "n": "Forest path keeper",
+    "role": "A forestry junior who goes to research-forest fieldwork",
+    "lines": [
+     "Our college is the only forestry college in the country. It started as the College of Forestry in 1982.",
+     "That's why the east side of campus is thick with trees. This path stays cool even in summer.",
+     "Go up the footbridge and look down at the forest path. It's a photo spot, sometimes with a line.",
+     "Grab a pinecone. No better souvenir from the forest college."
+    ]
+   }
+  },
+  {
+   "id": "gomduri_suit",
+   "icon": "🐻",
+   "n": "곰두리 탈 쓴 응원단원",
+   "role": "미래광장에서 축제 손님을 맞는 파란 곰 마스코트",
+   "at": {
+    "spot": "plaza",
+    "area": "^미래광장$"
+   },
+   "trail": "forest",
+   "lines": [
+    "안녕! 나 곰두리야. 파란 곰이라고 놀라지 마.",
+    "봄이면 여기 미래광장에 백령대동제 무대가 서. 2022년엔 3년 만에 다 같이 다시 모였지.",
+    "2026년 가을엔 춘천 다섯 대학이 연합축제 피어봄까지 열었어. 응원할 데가 늘었어!",
+    "올해부터 캠퍼스가 춘천, 강릉, 삼척, 원주 넷이야. 내 발도장 찍을 데도 늘었고."
+   ],
+   "en": {
+    "n": "Cheer squad member in the Gomduri suit",
+    "role": "The blue bear mascot greeting festival guests at Mirae Plaza",
+    "lines": [
+     "Hi! I'm Gomduri. Don't be surprised that I'm a blue bear.",
+     "In spring the Baengnyeong Daedongje stage goes up here at Mirae Plaza. In 2022 we all gathered again for the first time in three years.",
+     "In fall 2026, five Chuncheon colleges even held a joint festival, Pieobom. More places to cheer!",
+     "Since this year we have four campuses, Chuncheon, Gangneung, Samcheok and Wonju. More places for my paw prints too."
+    ]
+   }
+  },
+  {
+   "id": "museum_volunteer",
+   "icon": "🏺",
+   "n": "중앙박물관 해설 봉사 학생",
+   "role": "주말 해설을 돕는 사학 전공 학생",
+   "at": {
+    "near": "^강원대학교 중앙박물관$"
+   },
+   "trail": "since1947",
+   "find": "artifact",
+   "lines": [
+    "어서 오세요. 중앙박물관은 1979년 5월 1일에 문을 열었어요.",
+    "유물이 1만 6천 점이 넘어요. 하루에 다 보겠다는 계획은 보통 점심쯤 무너져요.",
+    "학교는 1947년 6월 14일 춘천농업대학으로 시작했어요. 강원도 첫 4년제 대학이었죠.",
+    "유물 번호표 하나가 떨어져 있던데 찾아 보세요. 학교 역사는 정문부터 걸으면 더 잘 보여요."
+   ],
+   "en": {
+    "n": "Museum volunteer guide",
+    "role": "A history student who helps with weekend museum tours",
+    "lines": [
+     "Welcome. The Central Museum opened on May 1, 1979.",
+     "There are over 16,000 artifacts. Plans to see them all in one day usually fall apart around lunch.",
+     "The school began on June 14, 1947 as Chuncheon Agricultural College, the first four-year college in Gangwon.",
+     "An artifact number tag fell somewhere, try to find it. The school's history reads better if you walk from the main gate."
+    ]
+   }
+  }
  ]
 }
