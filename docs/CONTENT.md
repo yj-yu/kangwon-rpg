@@ -19,3 +19,4 @@
 - 백령대동제 2022년 3년 만의 대면 개최: https://dhnews.co.kr/news/view/179524839969437
 - 중앙도서관 백령시네마: https://dhnews.co.kr/news/view/179512505881859
 - 닭갈비, 막국수, 300번 청춘노선은 school.js 설정(지역 메뉴, 셔틀)을 따랐다.
+- 동아리: https://www.kangwon.ac.kr/ko/conts/1042/web.do
