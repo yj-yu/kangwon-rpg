@@ -231,5 +231,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["300번 청춘노선", "Bus 300 C
 ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["닭갈비", "Spicy stir-fried chicken", "🍗", 1.17, 140], ["막국수", "Buckwheat noodles", "🍜", 1.18, 100]];
-// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 언론 기사에 미래도서관(지상 5층) 신축, 나머지는 외관 설명이 거의 없어 본부와 고층 신축만 정하고 섞기(자료 적음)
-window.SCHOOL.facades = { mix: {brick:.45, ribbon:.4, stone:.1, glass:.05}, names: [["대학본부","stone"], ["미래도서관","glass"], ["60주년 기념관","glass"], ["^중앙도서관$","stone"], ["의생명과학대학 B동","glass"], ["중앙박물관","stone"]], tint: {brick:"#ffffff"} };
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 언론 기사에 미래도서관(지상 5층) 신축, 나머지는 외관 설명이 거의 없어 본부와 고층 신축만 정하고 섞기(자료 적음) 로드뷰(2026-12-04): 중앙도서관은 흰 판석과 열주, 대학본부는 화강석, 공학관 쪽은 짙은 갈색 벽돌과 밝은 회색 판넬 건물이 섞임.
+window.SCHOOL.facades = { mix: {brick:.4, stone:.3, ribbon:.2, glass:.1}, names: [["대학본부","stone"], ["미래도서관","glass"], ["60주년 기념관","glass"], ["^중앙도서관$","stone"], ["의생명과학대학 B동","glass"], ["중앙박물관","stone"]], tint: {brick:"#d9c4bc", stone:"#f2f0ec"} };
