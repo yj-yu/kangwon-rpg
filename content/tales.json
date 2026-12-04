@@ -129,18 +129,18 @@
   }
  ],
  "finds": [
-  {"id": "gomduri", "icon": "🐻", "n": "곰두리 발도장", "d": "마스코트 곰두리가 찍고 간 발도장. 연적지 벚꽃 필 때 꼭 다시 오라는 뜻이라고.", "at": {"near": "^강원대학교 대학본부$"}, "en": {"n": "Gomduri paw print", "d": "A paw print left by Gomduri the mascot. Apparently it means come back when the Yeonjeokji cherries bloom."}},
-  {"id": "dropper", "icon": "🏺", "n": "작은 연적", "d": "연적지 이름이 된 그 물건. 벼루에 물 몇 방울 떨어뜨리는 그릇이다.", "at": {"area": "^연적지$", "spot": "pond"}, "en": {"n": "Little water dropper", "d": "The very object the pond is named after, a vessel for dripping water onto an inkstone."}},
-  {"id": "waterlily", "icon": "🪷", "n": "하얀 수련", "d": "연적지 위쪽 연못에 피는 하얀 수련. 아래쪽엔 붉은 수련이 있다.", "at": {"area": "^강원대학교 연적지 공원$", "spot": "pond"}, "en": {"n": "White water lily", "d": "A white lily from the upper tier of Yeonjeokji. The red ones grow below."}},
-  {"id": "tray", "icon": "🍚", "n": "백록관 식판", "d": "밖의 반값이라는 백록관 학식 식판. 지갑이 안도한다.", "at": {"near": "^백록관$"}, "en": {"n": "Baengnok Hall tray", "d": "A tray from the Baengnok Hall cafeteria, about half the price of outside. Your wallet sighs in relief."}},
-  {"id": "dakgalbi", "icon": "🍗", "n": "닭갈비 쿠폰", "d": "춘천에 왔으면 한 번은 먹어야 한다는 닭갈비 쿠폰.", "at": {"spot": "gate", "c": [-522, 29]}, "en": {"n": "Dakgalbi coupon", "d": "A coupon for spicy stir-fried chicken. If you're in Chuncheon, you have to try it once."}},
-  {"id": "makguksu", "icon": "🍜", "n": "막국수 그릇", "d": "춘천의 또 다른 맛 막국수. 시원한 국물에 더위가 물러간다.", "at": {"near": "^천지관$"}, "en": {"n": "Makguksu bowl", "d": "Chuncheon's other famous dish, buckwheat noodles. The cold broth chases off the heat."}},
-  {"id": "artifact", "icon": "🗿", "n": "유물 번호표", "d": "중앙박물관 유물 1만 6천여 점 가운데 하나에 붙은 번호표.", "at": {"near": "^강원대학교 중앙박물관$"}, "en": {"n": "Artifact tag", "d": "A number tag from one of the Central Museum's 16,000 plus artifacts."}},
-  {"id": "pinecone", "icon": "🌰", "n": "솔방울", "d": "산림대 숲길에서 주운 솔방울. 숲의 대학다운 기념품이다.", "at": {"near": "^산림대1호관$"}, "en": {"n": "Pine cone", "d": "A pine cone from the forestry college woods. A fitting souvenir from a forest university."}},
-  {"id": "paper", "icon": "📜", "n": "종이 한 장", "d": "산림대 부속 창강제지기술연구소 쪽에서 날아온 종이 한 장.", "at": {"near": "^창강제지연구소$"}, "en": {"n": "Sheet of paper", "d": "A sheet of paper that drifted over from the forestry college's Changgang paper research institute."}},
-  {"id": "cup", "icon": "🏆", "n": "KNU컵 메달", "d": "단과대학 대항 KNU컵 메달. 종목이 뭐든 결승전 응원은 뜨겁다.", "at": {"spot": "field", "area": "^대운동장$"}, "en": {"n": "KNU Cup medal", "d": "A medal from the inter college KNU Cup. Whatever the sport, the final gets loud."}},
-  {"id": "ticket", "icon": "🎬", "n": "백령시네마 표", "d": "도서관 안 영화관 표. 공부는 다음 편에.", "at": {"near": "^중앙도서관$"}, "en": {"n": "Baengnyeong Cinema ticket", "d": "A ticket for the cinema inside the library. Studying continues in the sequel."}},
-  {"id": "bus300", "icon": "🚌", "n": "청춘노선 버스표", "d": "정문과 시내를 잇는 300번 청춘노선 버스표.", "at": {"spot": "gate", "c": [-522, 29]}, "en": {"n": "Cheongchun line ticket", "d": "A ticket for Bus 300, the Cheongchun line between the main gate and downtown."}}
+  {"id": "gomduri", "icon": "🐻", "n": "곰두리 발도장", "d": "마스코트 곰두리가 찍고 간 발도장. 연적지 벚꽃 필 때 꼭 다시 오라는 뜻이라고.", "h": "학교 살림을 맡은 본부 건물 근처", "at": {"near": "^강원대학교 대학본부$"}, "en": {"n": "Gomduri paw print", "d": "A paw print left by Gomduri the mascot. Apparently it means come back when the Yeonjeokji cherries bloom.", "h": "Near the building that runs the school"}},
+  {"id": "dropper", "icon": "🏺", "n": "작은 연적", "d": "연적지 이름이 된 그 물건. 벼루에 물 몇 방울 떨어뜨리는 그릇이다.", "h": "선비 책상 위 물건 이름을 단 연못", "at": {"area": "^연적지$", "spot": "pond"}, "en": {"n": "Little water dropper", "d": "The very object the pond is named after, a vessel for dripping water onto an inkstone.", "h": "The pond named after something on a scholar's desk"}},
+  {"id": "waterlily", "icon": "🪷", "n": "하얀 수련", "d": "연적지 위쪽 연못에 피는 하얀 수련. 아래쪽엔 붉은 수련이 있다.", "h": "두 층으로 나뉜 연못의 위쪽 물가", "at": {"area": "^강원대학교 연적지 공원$", "spot": "pond"}, "en": {"n": "White water lily", "d": "A white lily from the upper tier of Yeonjeokji. The red ones grow below.", "h": "The upper tier of a two-level pond"}},
+  {"id": "tray", "icon": "🍚", "n": "백록관 식판", "d": "밖의 반값이라는 백록관 학식 식판. 지갑이 안도한다.", "h": "밖의 반값이라는 학생 식당 근처", "at": {"near": "^백록관$"}, "en": {"n": "Baengnok Hall tray", "d": "A tray from the Baengnok Hall cafeteria, about half the price of outside. Your wallet sighs in relief.", "h": "Near the cafeteria that costs half of outside"}},
+  {"id": "dakgalbi", "icon": "🍗", "n": "닭갈비 쿠폰", "d": "춘천에 왔으면 한 번은 먹어야 한다는 닭갈비 쿠폰.", "h": "시내 맛집으로 나가는 학교 어귀", "at": {"spot": "gate", "c": [-522, 29]}, "en": {"n": "Dakgalbi coupon", "d": "A coupon for spicy stir-fried chicken. If you're in Chuncheon, you have to try it once.", "h": "The campus entrance that leads out to town eateries"}},
+  {"id": "makguksu", "icon": "🍜", "n": "막국수 그릇", "d": "춘천의 또 다른 맛 막국수. 시원한 국물에 더위가 물러간다.", "h": "하늘과 땅을 이름에 담은 건물 근처", "at": {"near": "^천지관$"}, "en": {"n": "Makguksu bowl", "d": "Chuncheon's other famous dish, buckwheat noodles. The cold broth chases off the heat.", "h": "Near the building named for heaven and earth"}},
+  {"id": "artifact", "icon": "🗿", "n": "유물 번호표", "d": "중앙박물관 유물 1만 6천여 점 가운데 하나에 붙은 번호표.", "h": "유물 1만 6천 점이 잠든 전시관", "at": {"near": "^강원대학교 중앙박물관$"}, "en": {"n": "Artifact tag", "d": "A number tag from one of the Central Museum's 16,000 plus artifacts.", "h": "The museum where sixteen thousand relics rest"}},
+  {"id": "pinecone", "icon": "🌰", "n": "솔방울", "d": "산림대 숲길에서 주운 솔방울. 숲의 대학다운 기념품이다.", "h": "숲의 대학 첫 번째 건물 근처", "at": {"near": "^산림대1호관$"}, "en": {"n": "Pine cone", "d": "A pine cone from the forestry college woods. A fitting souvenir from a forest university.", "h": "Near the first building of the forest college"}},
+  {"id": "paper", "icon": "📜", "n": "종이 한 장", "d": "산림대 부속 창강제지기술연구소 쪽에서 날아온 종이 한 장.", "h": "종이를 연구하는 작은 연구소 곁", "at": {"near": "^창강제지연구소$"}, "en": {"n": "Sheet of paper", "d": "A sheet of paper that drifted over from the forestry college's Changgang paper research institute.", "h": "Beside a small lab that studies paper"}},
+  {"id": "cup", "icon": "🏆", "n": "KNU컵 메달", "d": "단과대학 대항 KNU컵 메달. 종목이 뭐든 결승전 응원은 뜨겁다.", "h": "단과대학 대항전이 열리는 큰 운동장", "at": {"spot": "field", "area": "^대운동장$"}, "en": {"n": "KNU Cup medal", "d": "A medal from the inter college KNU Cup. Whatever the sport, the final gets loud.", "h": "The big field where colleges face off"}},
+  {"id": "ticket", "icon": "🎬", "n": "백령시네마 표", "d": "도서관 안 영화관 표. 공부는 다음 편에.", "h": "영화관이 숨어 있는 책의 집", "at": {"near": "^중앙도서관$"}, "en": {"n": "Baengnyeong Cinema ticket", "d": "A ticket for the cinema inside the library. Studying continues in the sequel.", "h": "The house of books with a cinema hidden inside"}},
+  {"id": "bus300", "icon": "🚌", "n": "청춘노선 버스표", "d": "정문과 시내를 잇는 300번 청춘노선 버스표.", "h": "시내로 가는 번호 버스가 서는 곳", "at": {"spot": "gate", "c": [-522, 29]}, "en": {"n": "Cheongchun line ticket", "d": "A ticket for Bus 300, the Cheongchun line between the main gate and downtown.", "h": "Where the numbered bus into town stops"}}
  ],
  "folks": [
   {
@@ -160,6 +160,10 @@
     "위쪽엔 하얀 수련, 아래쪽엔 붉은 수련이 펴요. 겨울엔 얼음 위로 눈이 쌓이고.",
     "등나무 그늘에서 쉬었다가 수련길 한 바퀴 돌아 봐요. 하얀 꽃 한 송이 떠 있을 거예요."
    ],
+   "after": [
+    "대운동장까지 다녀왔어요? 연못에서 운동장까지, 조용한 데서 제일 시끄러운 데로 간 셈이네요.",
+    "벚꽃 질 무렵 다시 와요. 꽃잎이 수련 잎 위에 내려앉을 때가 제일 예뻐요."
+   ],
    "en": {
     "n": "Neighbor watching the water lilies",
     "role": "A Hyoja-dong resident who photographs Yeonjeokji every season",
@@ -168,6 +172,10 @@
      "A yeonjeok is the little vessel that pours water onto an inkstone. Such a dignified name for a pond.",
      "White lilies bloom in the upper pond, red ones in the lower. In winter, snow piles on the ice.",
      "Rest under the wisteria, then walk the lily path. There should be a white blossom floating."
+    ],
+    "after": [
+     "You went all the way to the Grand Field? From the quietest pond to the loudest spot on campus.",
+     "Come back as the cherry blossoms fall. Petals landing on the lily pads is the best view of the year."
     ]
    }
   },
@@ -186,6 +194,10 @@
     "시험 끝나는 날만 닭갈비 먹으러 나가요. 그날까지는 여기서 버텨요.",
     "식판 하나 남는 거 봤어요. 기념품으로 가져가도 아무도 모를 거예요. 아마도요."
    ],
+   "after": [
+    "다 돌았어? 백록관 들렀으면 지갑이 고마워했을 거야.",
+    "학기 말에 KNU컵 결승 응원 가자. 목이 쉬어도 학식 국물 한 그릇이면 금방 나아."
+   ],
    "en": {
     "n": "Baengnok Hall budget freshman",
     "role": "A freshman saving on food at the Baengnok Hall cafeteria",
@@ -193,6 +205,10 @@
      "A meal here costs about half what it does outside. My wallet loves Baengnok Hall.",
      "I only go out for dakgalbi on the day exams end. Until then, I hold out here.",
      "I saw a spare tray. Take it as a souvenir and nobody will notice. Probably."
+    ],
+    "after": [
+     "Did the whole loop? If you stopped at Baengnok Hall, your wallet says thanks.",
+     "Let's go cheer at the KNU Cup final at the end of term. A bowl of cafeteria soup fixes a hoarse voice."
     ]
    }
   },
@@ -212,6 +228,10 @@
     "구름다리 올라가서 숲길 내려다봐. 사진 명소라 줄 설 때도 있어.",
     "솔방울 하나 주워 가. 숲의 대학 기념품으로 이만한 게 없어."
    ],
+   "after": [
+    "도서관까지 갔다 왔구나. 숲에서 시작해서 책으로 끝나는 길이야. 종이도 결국 나무에서 오잖아.",
+    "가을에 구름다리 다시 와 봐. 단풍 든 숲길이 발아래로 쫙 깔려."
+   ],
    "en": {
     "n": "Forest path keeper",
     "role": "A forestry junior who goes to research-forest fieldwork",
@@ -220,6 +240,10 @@
      "That's why the east side of campus is thick with trees. This path stays cool even in summer.",
      "Go up the footbridge and look down at the forest path. It's a photo spot, sometimes with a line.",
      "Grab a pinecone. No better souvenir from the forest college."
+    ],
+    "after": [
+     "You made it to the library. A walk that starts in the woods and ends in books. Paper comes from trees, after all.",
+     "Come back to the skybridge in autumn. The red forest path spreads out right under your feet."
     ]
    }
   },
@@ -239,6 +263,10 @@
     "2026년 가을엔 춘천 다섯 대학이 연합축제 피어봄까지 열었어. 응원할 데가 늘었어!",
     "올해부터 캠퍼스가 춘천, 강릉, 삼척, 원주 넷이야. 내 발도장 찍을 데도 늘었고."
    ],
+   "after": [
+    "끝까지 걸었네! 곰두리도 그 길 좋아해. 탈 쓰고 걸으면 좀 덥지만.",
+    "백령대동제 때 미래광장으로 와. 파란 곰이 제일 앞에서 손 흔들고 있을 거야."
+   ],
    "en": {
     "n": "Cheer squad member in the Gomduri suit",
     "role": "The blue bear mascot greeting festival guests at Mirae Plaza",
@@ -247,6 +275,10 @@
      "In spring the Baengnyeong Daedongje stage goes up here at Mirae Plaza. In 2022 we all gathered again for the first time in three years.",
      "In fall 2026, five Chuncheon colleges even held a joint festival, Pieobom. More places to cheer!",
      "Since this year we have four campuses, Chuncheon, Gangneung, Samcheok and Wonju. More places for my paw prints too."
+    ],
+    "after": [
+     "You walked it all! Gomduri loves that path too, though it gets warm in the suit.",
+     "Come to Future Plaza during the Baekryeong Festival. The blue bear will be waving from the very front."
     ]
    }
   },
@@ -266,6 +298,10 @@
     "학교는 1947년 6월 14일 춘천농업대학으로 시작했어요. 강원도 첫 4년제 대학이었죠.",
     "유물 번호표 하나가 떨어져 있던데 찾아 보세요. 학교 역사는 정문부터 걸으면 더 잘 보여요."
    ],
+   "after": [
+    "대학본부까지 오셨네요. 농업대학에서 지금까지, 학교 이름이 몇 번 바뀌었는지 세어 보셨어요?",
+    "주말에 박물관 해설 들으러 오세요. 유물이 많아서 하루에 다 못 보는 건 저도 마찬가지예요."
+   ],
    "en": {
     "n": "Museum volunteer guide",
     "role": "A history student who helps with weekend museum tours",
@@ -274,6 +310,10 @@
      "There are over 16,000 artifacts. Plans to see them all in one day usually fall apart around lunch.",
      "The school began on June 14, 1947 as Chuncheon Agricultural College, the first four-year college in Gangwon.",
      "An artifact number tag fell somewhere, try to find it. The school's history reads better if you walk from the main gate."
+    ],
+    "after": [
+     "You made it to University Headquarters. Did you count how many times the school's name changed since the farm college days?",
+     "Come hear a weekend tour at the museum. There's too much to see in one day. Same for me."
     ]
    }
   }

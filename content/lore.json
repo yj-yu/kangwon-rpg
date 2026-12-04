@@ -150,14 +150,14 @@
     5
    ],
    "icon": "🎉",
-   "t": "대동제와 백령체전",
-   "en": "Daedongje and the Baekryeong Games",
+   "t": "백령대동제와 백령체전",
+   "en": "Baekryeong Festival and the Baekryeong Games",
    "hint": "백령아트센터 앞 무대 쪽으로 가 보기",
    "hintEn": "Head toward the stage by Baekryeong Art Center",
    "rx": "백령아트센터",
    "xp": 70,
-   "say": "5월엔 낮엔 체전, 밤엔 공연이라 하루가 짧아요.",
-   "sayEn": "May means sports by day and concerts by night. The days are too short."
+   "say": "백령대동제 땐 미래광장에 무대가 서요. 낮엔 체전, 밤엔 공연이라 하루가 짧아요.",
+   "sayEn": "During the Baekryeong Festival a stage goes up on Future Plaza. Games by day, concerts by night, and the day flies by."
   },
   {
    "id": "final",
@@ -224,5 +224,92 @@
    "say": "춘천 겨울엔 졸업 사진 찍을 때도 패딩은 가운 밑에 입어요.",
    "sayEn": "In a Chuncheon winter, your padded coat goes under the graduation gown."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "300번 청춘노선 버스가 정문에 딱 맞춰 들어온다.",
+    "en": "The No. 300 Youth Line bus pulls up at the main gate right on cue."
+   },
+   {
+    "t": "춘천 아침 안개가 걷히면 오늘 할 일이 또렷하게 보인다.",
+    "en": "Once the Chuncheon morning fog lifts, today's to-do list comes into focus."
+   },
+   {
+    "t": "백록관 학식으로 아낀 돈이 저녁 닭갈비가 된다.",
+    "en": "What you save at the Baengnok Hall cafeteria turns into dakgalbi tonight."
+   },
+   {
+    "t": "KNU컵 응원석에서 내 목소리가 제일 멀리 간다.",
+    "en": "Your voice carries farthest in the KNU Cup stands."
+   },
+   {
+    "t": "산림대 구름다리에서 찍은 사진이 엽서처럼 나온다.",
+    "en": "Your shot from the Forestry skybridge comes out like a postcard."
+   },
+   {
+    "t": "백령시네마에 보고 싶던 영화가 걸린다. 공부는 그다음에.",
+    "en": "The Baengnyeong Cinema is showing the film you wanted. Study after."
+   }
+  ],
+  "items": [
+   {
+    "i": "🍗",
+    "n": "춘천 닭갈비 쿠폰",
+    "en": {
+     "n": "Chuncheon dakgalbi coupon"
+    }
+   },
+   {
+    "i": "🥢",
+    "n": "막국수 젓가락",
+    "en": {
+     "n": "Makguksu chopsticks"
+    }
+   },
+   {
+    "i": "🐻",
+    "n": "곰두리 인형",
+    "en": {
+     "n": "Gomduri plush"
+    }
+   },
+   {
+    "i": "🌲",
+    "n": "산림대 솔방울",
+    "en": {
+     "n": "Pine cone from the Forestry college"
+    }
+   },
+   {
+    "i": "🎟️",
+    "n": "백령시네마 표",
+    "en": {
+     "n": "Baengnyeong Cinema ticket"
+    }
+   }
+  ]
+ },
+ "cheer": {
+  "n": "백령응원단",
+  "d": "강원대학교 응원단. 백령대동제 같은 학교 행사 무대에 오른다.",
+  "calls": [
+   {
+    "t": "가자 강원대!",
+    "en": "Go Kangwon!"
+   },
+   {
+    "t": "곰두리 힘내라!",
+    "en": "Go, Gomduri!"
+   },
+   {
+    "t": "백령, 하나 되자!",
+    "en": "Baekryeong, as one!"
+   }
+  ],
+  "en": {
+   "n": "Baekryeong Cheering Squad",
+   "d": "Kangwon National University's cheer squad, on stage at campus events like the Baekryeong Festival."
+  }
+ }
 }
