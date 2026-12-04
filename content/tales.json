@@ -1,0 +1,145 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "yeonjeok",
+   "icon": "🪷",
+   "n": "연적지 수련길",
+   "intro": "캠퍼스 한가운데 연적지는 이름부터 선비 책상 위 물건에서 왔다. 수련이 가득한 연못을 돌고, 등나무 그늘에서 쉬고, 싼 학식으로 마무리하는 길.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {"area": "^연적지$", "spot": "pond"},
+     "n": "연적지",
+     "t": "연적(硯滴)은 벼루에 물을 따르는 작은 그릇이다. 연못은 두 층으로 나뉘는데, 위쪽엔 하얀 수련, 아래쪽엔 붉은 수련이 핀다. 초여름엔 수면이 거의 꽃으로 덮인다.",
+     "en": {"n": "Yeonjeokji Pond", "t": "A yeonjeok is the little water dropper used to wet an inkstone. The pond has two tiers, white water lilies above and red ones below, and in early summer the surface is almost all flowers."}
+    },
+    {
+     "at": {"area": "^강원대학교 연적지 공원$", "spot": "pond"},
+     "n": "등나무 그늘",
+     "t": "연못가 등나무 쉼터는 한여름에도 바람이 지나간다. 겨울엔 얼어붙은 연못 위로 눈이 쌓여 또 다른 풍경이 된다.",
+     "en": {"n": "Wisteria Shade", "t": "The wisteria arbor by the pond catches a breeze even in midsummer. In winter, snow piles on the frozen pond for a whole different view."}
+    },
+    {
+     "at": {"near": "^백록관$"},
+     "n": "백록관 식당",
+     "t": "연적지에서 정문 쪽으로 내려가면 백록관 식당이다. 밖에서 먹는 값의 절반쯤이라 지갑이 가벼운 날 발길이 절로 향한다.",
+     "en": {"n": "Baengnok Hall Cafeteria", "t": "Head down from the pond toward the main gate and you reach the Baengnok Hall cafeteria. Meals cost about half of what they do outside, so your feet find their way here on lean days."}
+    },
+    {
+     "at": {"spot": "field", "area": "^대운동장$"},
+     "n": "대운동장",
+     "t": "학기마다 단과대학 팀이 축구, 농구, 족구, 피구로 붙는 KNU컵이 열린다. 응원석에선 학과 자존심이 걸린 함성이 터진다.",
+     "en": {"n": "Main Field", "t": "Every semester, college teams face off in soccer, basketball, jokgu and dodgeball for the KNU Cup. The stands roar with department pride."}
+    }
+   ],
+   "quiz": {
+    "q": "연적지 이름에 들어간 '연적'은 무엇일까요?",
+    "o": ["벼루에 물을 따르는 그릇", "연꽃의 씨앗", "붉은 물고기"],
+    "a": 0,
+    "en": {"q": "What is the 'yeonjeok' in Yeonjeokji's name?", "o": ["A water dropper for an inkstone", "A lotus seed", "A red fish"]}
+   },
+   "en": {"n": "Yeonjeokji Lily Walk", "intro": "Yeonjeokji, the pond at the heart of campus, is named after an object from a scholar's desk. Circle its water lilies, rest under the wisteria and finish with a cheap cafeteria meal."}
+  },
+  {
+   "id": "since1947",
+   "icon": "🏛️",
+   "n": "춘천농업대학에서 통합 강원대까지",
+   "intro": "1947년 6월 14일 강원도 첫 4년제 대학인 도립 춘천농업대학으로 출발해, 2026년에는 네 캠퍼스를 거느린 통합 강원대학교가 되었다. 그 사이 이야기를 찾아 걸어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {"spot": "gate", "c": [-522, 29]},
+     "n": "정문",
+     "t": "1953년 국립이 되면서 학교는 효자동 이 자리로 옮겨 왔다. 정문 앞에 서는 300번 청춘노선 버스가 시내와 캠퍼스를 잇는다.",
+     "en": {"n": "Main Gate", "t": "When it became national in 1953, the school moved here to Hyoja-dong. The Bus 300 Cheongchun line stops at this gate and links campus with downtown."}
+    },
+    {
+     "at": {"near": "^실사구시관$"},
+     "n": "실사구시관",
+     "t": "교훈 실사구시를 그대로 이름에 달았다. 실제에서 진리를 찾으라는 말인데, 시험 기간엔 '실제로 공부해야 학점이 나온다'로 읽힌다.",
+     "en": {"n": "Silsagusi Hall", "t": "Named straight after the motto, silsagusi, seek truth from facts. During exams it reads more like 'actually study and the grades will come.'"}
+    },
+    {
+     "at": {"near": "^강원대학교 중앙박물관$"},
+     "n": "중앙박물관",
+     "t": "1979년 5월 1일 문을 열었고 유물이 1만 6천 점을 넘는다. 하루에 다 보겠다는 계획은 대개 점심 무렵 무너진다.",
+     "en": {"n": "Central Museum", "t": "Opened on May 1, 1979, it holds over 16,000 artifacts. Plans to see it all in a day usually fall apart by lunch."}
+    },
+    {
+     "at": {"near": "^강원대학교 대학본부$"},
+     "n": "대학본부",
+     "t": "1970년 강원대학, 1978년 강원대학교, 2006년 삼척대와 통합. 그리고 2026년 3월 1일 강릉원주대와 합쳐 춘천, 강릉, 삼척, 원주 네 캠퍼스가 한 학교가 되었다. 본부 앞이 요즘 부쩍 바쁜 이유다.",
+     "en": {"n": "University Headquarters", "t": "Kangwon College in 1970, Kangwon National University in 1978, a merger with Samcheok in 2006, then on March 1, 2026 a merger with Gangneung-Wonju that joined four campuses, Chuncheon, Gangneung, Samcheok and Wonju. No wonder it's busy out front lately."}
+    }
+   ],
+   "quiz": {
+    "q": "강원대학교의 첫 이름은 무엇이었을까요?",
+    "o": ["도립 춘천농업대학", "춘천사범학교", "강원대학"],
+    "a": 0,
+    "en": {"q": "What was Kangwon National University's first name?", "o": ["Provincial Chuncheon Agricultural College", "Chuncheon Normal School", "Kangwon College"]}
+   },
+   "en": {"n": "From Farm College to One Kangwon", "intro": "It started on June 14, 1947 as the provincial Chuncheon Agricultural College, Gangwon's first four year college, and in 2026 it became a merged university with four campuses. Walk through what happened in between."}
+  },
+  {
+   "id": "forest",
+   "icon": "🌲",
+   "n": "숲의 대학",
+   "intro": "강원대에는 나라에 하나뿐인 임업 단과대학이 있다. 그래서인지 캠퍼스 동쪽엔 나무 우거진 길이 많다. 숲길을 지나 축제 광장과 도서관까지 가 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {"near": "^산림대1호관$"},
+     "n": "산림환경과학대학",
+     "t": "1982년 임과대학으로 시작한, 국내 유일의 임업 분야 단과대학이다. 학술림과 제지 연구소까지 거느렸다.",
+     "en": {"n": "College of Forest and Environmental Sciences", "t": "Founded in 1982 as the College of Forestry, it's the only forestry college of its kind in Korea, complete with an academic forest and a paper research institute."}
+    },
+    {
+     "at": {"near": "^산림대 구름다리$"},
+     "n": "산림대 구름다리",
+     "t": "건물과 건물을 잇는 구름다리에서 내려다보면 숲길이 한눈에 들어온다. 학생들 사이에선 사진 명소로 통한다.",
+     "en": {"n": "Forestry Skybridge", "t": "From the skybridge between buildings, the forest path below spreads out in one view. Students know it as a photo spot."}
+    },
+    {
+     "at": {"near": "^산림대정자"},
+     "n": "산림대 정자",
+     "t": "숲 가장자리 작은 정자. 앉아 있으면 바람 소리 말고는 들리는 게 없다. 과제 마감도 잠깐은 잊힌다.",
+     "en": {"n": "Forestry Pavilion", "t": "A small pavilion at the forest's edge. Sit down and all you hear is wind. Even a deadline fades for a moment."}
+    },
+    {
+     "at": {"spot": "plaza", "area": "^미래광장$"},
+     "n": "미래광장",
+     "t": "봄이면 이 광장에 백령대동제 무대가 선다. 2022년에는 3년 만에 사람들이 다시 모여 축제를 열었다.",
+     "en": {"n": "Mirae Plaza", "t": "In spring the Baengnyeong Daedongje stage goes up here. In 2022 people gathered in person again for the first time in three years."}
+    },
+    {
+     "at": {"near": "^중앙도서관$"},
+     "n": "중앙도서관",
+     "t": "도서관 안에 백령시네마라는 영화관이 있다. 공부하러 왔다가 영화 한 편 보고 가는 날도 있다.",
+     "en": {"n": "Central Library", "t": "There's a cinema inside the library called Baengnyeong Cinema. Some days you come to study and leave having watched a movie."}
+    }
+   ],
+   "quiz": {
+    "q": "강원대 산림환경과학대학은 몇 년에 문을 열었을까요?",
+    "o": ["1982년", "1947년", "2006년"],
+    "a": 0,
+    "en": {"q": "When was KNU's College of Forest and Environmental Sciences founded?", "o": ["1982", "1947", "2006"]}
+   },
+   "en": {"n": "A University of Forests", "intro": "Kangwon has the only forestry college of its kind in Korea, and the east side of campus is thick with tree lined paths. Walk the woods to the festival plaza and the library."}
+  }
+ ],
+ "finds": [
+  {"id": "gomduri", "icon": "🐻", "n": "곰두리 발도장", "d": "마스코트 곰두리가 찍고 간 발도장. 연적지 벚꽃 필 때 꼭 다시 오라는 뜻이라고.", "at": {"near": "^강원대학교 대학본부$"}, "en": {"n": "Gomduri paw print", "d": "A paw print left by Gomduri the mascot. Apparently it means come back when the Yeonjeokji cherries bloom."}},
+  {"id": "dropper", "icon": "🏺", "n": "작은 연적", "d": "연적지 이름이 된 그 물건. 벼루에 물 몇 방울 떨어뜨리는 그릇이다.", "at": {"area": "^연적지$", "spot": "pond"}, "en": {"n": "Little water dropper", "d": "The very object the pond is named after, a vessel for dripping water onto an inkstone."}},
+  {"id": "waterlily", "icon": "🪷", "n": "하얀 수련", "d": "연적지 위쪽 연못에 피는 하얀 수련. 아래쪽엔 붉은 수련이 있다.", "at": {"area": "^강원대학교 연적지 공원$", "spot": "pond"}, "en": {"n": "White water lily", "d": "A white lily from the upper tier of Yeonjeokji. The red ones grow below."}},
+  {"id": "tray", "icon": "🍚", "n": "백록관 식판", "d": "밖의 반값이라는 백록관 학식 식판. 지갑이 안도한다.", "at": {"near": "^백록관$"}, "en": {"n": "Baengnok Hall tray", "d": "A tray from the Baengnok Hall cafeteria, about half the price of outside. Your wallet sighs in relief."}},
+  {"id": "dakgalbi", "icon": "🍗", "n": "닭갈비 쿠폰", "d": "춘천에 왔으면 한 번은 먹어야 한다는 닭갈비 쿠폰.", "at": {"spot": "gate", "c": [-522, 29]}, "en": {"n": "Dakgalbi coupon", "d": "A coupon for spicy stir-fried chicken. If you're in Chuncheon, you have to try it once."}},
+  {"id": "makguksu", "icon": "🍜", "n": "막국수 그릇", "d": "춘천의 또 다른 맛 막국수. 시원한 국물에 더위가 물러간다.", "at": {"near": "^천지관$"}, "en": {"n": "Makguksu bowl", "d": "Chuncheon's other famous dish, buckwheat noodles. The cold broth chases off the heat."}},
+  {"id": "artifact", "icon": "🗿", "n": "유물 번호표", "d": "중앙박물관 유물 1만 6천여 점 가운데 하나에 붙은 번호표.", "at": {"near": "^강원대학교 중앙박물관$"}, "en": {"n": "Artifact tag", "d": "A number tag from one of the Central Museum's 16,000 plus artifacts."}},
+  {"id": "pinecone", "icon": "🌰", "n": "솔방울", "d": "산림대 숲길에서 주운 솔방울. 숲의 대학다운 기념품이다.", "at": {"near": "^산림대1호관$"}, "en": {"n": "Pine cone", "d": "A pine cone from the forestry college woods. A fitting souvenir from a forest university."}},
+  {"id": "paper", "icon": "📜", "n": "종이 한 장", "d": "산림대 부속 창강제지기술연구소 쪽에서 날아온 종이 한 장.", "at": {"near": "^창강제지연구소$"}, "en": {"n": "Sheet of paper", "d": "A sheet of paper that drifted over from the forestry college's Changgang paper research institute."}},
+  {"id": "cup", "icon": "🏆", "n": "KNU컵 메달", "d": "단과대학 대항 KNU컵 메달. 종목이 뭐든 결승전 응원은 뜨겁다.", "at": {"spot": "field", "area": "^대운동장$"}, "en": {"n": "KNU Cup medal", "d": "A medal from the inter college KNU Cup. Whatever the sport, the final gets loud."}},
+  {"id": "ticket", "icon": "🎬", "n": "백령시네마 표", "d": "도서관 안 영화관 표. 공부는 다음 편에.", "at": {"near": "^중앙도서관$"}, "en": {"n": "Baengnyeong Cinema ticket", "d": "A ticket for the cinema inside the library. Studying continues in the sequel."}},
+  {"id": "bus300", "icon": "🚌", "n": "청춘노선 버스표", "d": "정문과 시내를 잇는 300번 청춘노선 버스표.", "at": {"spot": "gate", "c": [-522, 29]}, "en": {"n": "Cheongchun line ticket", "d": "A ticket for Bus 300, the Cheongchun line between the main gate and downtown."}}
+ ]
+}
