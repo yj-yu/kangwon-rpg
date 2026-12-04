@@ -52,6 +52,22 @@
   {
    "t": "가을엔 캠퍼스 단풍이 예뻐서 수업 가는 길에 자꾸 멈춰요.",
    "en": "Autumn leaves on campus are so pretty I keep stopping on the way to class."
+  },
+  {
+   "t": "춘천은 호수가 많아서 '호반의 도시'래요. 의암호 따라 자전거 타면 하루가 금방 가요.",
+   "en": "Chuncheon has so many lakes it's called the lakeside city. Bike along Uiamho and the day flies by."
+  },
+  {
+   "t": "ITX 타면 서울 금방 간대서 주말마다 고민해요. 결국 닭갈비 먹고 남아요.",
+   "en": "The ITX gets you to Seoul fast, so every weekend I think about going. I end up staying for dak-galbi."
+  },
+  {
+   "t": "춘천 막국수는 메밀 향이 진해요. 여름엔 닭갈비보다 막국수파예요.",
+   "en": "Chuncheon makguksu has a strong buckwheat flavor. In summer I'm team makguksu over dak-galbi."
+  },
+  {
+   "t": "겨울 아침엔 공지천 쪽 물안개가 캠퍼스까지 넘어와요. 첫 수업 가는 길이 몽환적이에요.",
+   "en": "On winter mornings the mist from Gongjicheon creeps onto campus. The walk to first period feels like a dream."
   }
  ],
  "near": [
@@ -94,6 +110,66 @@
    "rx": "이룸관|다온관|새롬관|율곡관|퇴계관|다산관",
    "t": "기숙사 식당 메뉴 사진 찍어서 단톡방에 올리는 게 제 일이에요.",
    "en": "Posting the dorm cafeteria menu to the group chat is my job."
+  },
+  {
+   "rx": "난지원|국지원",
+   "t": "난지원이 이 학교 첫 기숙사였대요. 1980년부터라니 선배가 몇 대째인지 모르겠어요.",
+   "en": "Nanjiwon was the school's first dorm, since 1980. I can't even count how many generations lived here."
+  },
+  {
+   "rx": "약학대학",
+   "t": "약대 실습실 앞을 지나면 소독약 냄새가 살짝 나요. 이상하게 마음이 정돈돼요.",
+   "en": "Walking past the pharmacy labs there's a faint antiseptic smell. Oddly, it tidies my mind."
+  },
+  {
+   "rx": "수의과대학|부속동물병원",
+   "t": "동물병원 대기실에서 고양이랑 눈이 마주쳤어요. 저보다 훨씬 침착하던데요.",
+   "en": "I locked eyes with a cat in the animal hospital waiting room. It was much calmer than me."
+  },
+  {
+   "rx": "인문대학",
+   "t": "인문대 계단에 앉아 책 읽는 사람이 꼭 한 명은 있어요. 오늘은 저예요.",
+   "en": "There's always someone reading on the humanities steps. Today it's me."
+  },
+  {
+   "rx": "사회과학대학",
+   "t": "사회대 게시판엔 토론 대회 포스터가 늘 붙어 있어요. 말 잘하는 사람들이 모이는 곳이에요.",
+   "en": "The social sciences board always has a debate contest poster. This is where the talkers gather."
+  },
+  {
+   "rx": "경영대",
+   "t": "경영대 앞에선 팀플 발표 리허설이 끝없이 들려요. 슬라이드 넘기는 손이 다들 빨라요.",
+   "en": "Outside the business building you hear endless team presentation rehearsals. Everyone's quick on the slide clicker."
+  },
+  {
+   "rx": "공과대학",
+   "t": "공대 1호관부터 6호관까지 다 돌면 산책 한 코스 나와요.",
+   "en": "Walk every engineering hall from 1 to 6 and you've done a full walking course."
+  },
+  {
+   "rx": "농업생명과학대학|동생대",
+   "t": "농생대랑 동생대 쪽은 실습 밭이랑 축사가 가까워서 계절 냄새가 제일 먼저 와요.",
+   "en": "Near the agriculture and animal life buildings, the fields and barns bring each season's smell first."
+  },
+  {
+   "rx": "문화예술대학|음악관|무용관",
+   "t": "음악관 창문이 열려 있으면 피아노 소리가 연적지까지 들려요.",
+   "en": "When the music building windows are open, piano drifts all the way to Yeonjeokji pond."
+  },
+  {
+   "rx": "의생명과학대학",
+   "t": "의생명과학대 건물은 늘 불이 켜져 있어요. 세포는 주말을 모른대요.",
+   "en": "The biomedical science building always has its lights on. Cells don't know about weekends, apparently."
+  },
+  {
+   "rx": "강원대학교병원",
+   "t": "학교 병원이 캠퍼스 바로 옆이라 동네 분들도 많이 오가요. 늘 사람 냄새 나는 곳이에요.",
+   "en": "The university hospital is right by campus, so neighbors come and go all day. It always feels lived in."
+  },
+  {
+   "rx": "60주년 기념관",
+   "t": "60주년 기념관이 있으니 80주년엔 뭘 지을지 벌써 궁금해요.",
+   "en": "There's a 60th Anniversary Hall, so I'm already curious what they'll build for the 80th."
   }
  ],
  "seasons": [
