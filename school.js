@@ -217,7 +217,24 @@ Object.assign(window.SCHOOL, {
 window.SCHOOL.landmarks = [
  {"id": "gate", "kind": "gate", "style": "parts", "at": [-545, 37], "name": ["강원대학교 정문", "KNU Main Gate"], "plate": ["강원대학교", "KANGWON NATIONAL UNIVERSITY"], "about": ["길 양쪽에 넓은 갓을 얹은 화강석 기둥이 서 있고, 바깥으로 둥근 흰 구슬등을 올린 낮은 돌담이 이어져요.", "Granite pillars with broad cornice caps stand on both sides of the road, with low stone walls topped by round white lamps running outward."], "w": 14, "parts": [{"t": "box", "s": [1.4, 7.5, 1.4], "p": [7.6, 3.75, 0], "c": "#cfcdc7", "m": 1}, {"t": "box", "s": [2.0, 0.5, 2.0], "p": [7.6, 7.75, 0], "c": "#bab8b2", "m": 1}, {"t": "box", "s": [1.7, 0.3, 1.7], "p": [7.6, 8.1, 0], "c": "#bab8b2", "m": 1}, {"t": "box", "s": [1.4, 7.5, 1.4], "p": [12.6, 3.75, 0], "c": "#cfcdc7"}, {"t": "box", "s": [2.0, 0.5, 2.0], "p": [12.6, 7.75, 0], "c": "#bab8b2"}, {"t": "box", "s": [10, 1.2, 0.8], "p": [13.5, 0.6, 0], "c": "#bdb9b0", "m": 1}, {"t": "ball", "s": [0.3, 1], "p": [10, 1.5, 0], "c": "#f6f4ec", "m": 1, "rep": [5, 2.0, 0, 0]}, {"t": "plate", "s": [5, 0.7], "p": [-7.6, 4.2, 0.72], "vert": true, "bg": "#cfcdc7", "fg": "#1c3b6e"}]},
  {"id": "future", "kind": "sculpture", "at": [-105.5, -392.4], "name": ["미래창조상", "Future Creation Statue"], "about": ["학생들이 지나다니는 길목의 조형물 미래창조상.", "The Future Creation sculpture on a path students walk every day."], "style": "wing", "h": 6},
- {"id": "mascot", "kind": "animal", "at": [-480, 70]}
+ {"id": "mascot", "kind": "animal", "at": [-480, 70]},
+ {"id": "sesimjeong", "kind": "gate", "style": "parts", "rot": 45, "fit": false, "w": 6, "at": [-173, -217], "name": ["연적지 세심정", "Yeonjeokji Sesimjeong Pavilion"], "plate": ["세심정", "SESIMJEONG"], "about": ["연적지 연못가에 세워진 전통 정자예요. 봄이면 벚꽃과 연못 풍경이 어우러지는 강원대 대표 명소예요.", "A traditional pavilion on the shore of Yeonjeokji Pond, famous for spring cherry blossoms and lakeside views."], "parts": [
+  {"t": "box", "s": [6.0, 0.4, 6.0], "p": [0, 0.15, 0], "c": "#9e988c"},
+  {"t": "box", "s": [5.4, 0.7, 5.4], "p": [0, 0.55, 0], "c": "#b8b2a6"},
+  {"t": "box", "s": [5.0, 0.2, 5.0], "p": [0, 0.95, 0], "c": "#9c6b43"},
+  {"t": "box", "s": [0.55, 0.3, 0.55], "p": [2.0, 1.15, 2.0], "c": "#c2bcb0", "m": 1},
+  {"t": "box", "s": [0.55, 0.3, 0.55], "p": [2.0, 1.15, -2.0], "c": "#c2bcb0", "m": 1},
+  {"t": "cyl", "s": [0.22, 0.24, 3.0, 10], "p": [2.0, 2.55, 2.0], "c": "#7a3522", "m": 1},
+  {"t": "cyl", "s": [0.22, 0.24, 3.0, 10], "p": [2.0, 2.55, -2.0], "c": "#7a3522", "m": 1},
+  {"t": "box", "s": [4.6, 0.32, 0.28], "p": [0, 3.95, 2.0], "c": "#2e6953"},
+  {"t": "box", "s": [4.6, 0.32, 0.28], "p": [0, 3.95, -2.0], "c": "#2e6953"},
+  {"t": "box", "s": [0.28, 0.32, 4.6], "p": [2.0, 3.95, 0], "c": "#2e6953", "m": 1},
+  {"t": "roof", "p": [0, 5.1, 0], "k": [7.4, 2.0, 7.4], "c": "#3b4046"},
+  {"t": "box", "s": [2.2, 0.3, 0.35], "p": [0, 6.15, 0], "c": "#26292e"},
+  {"t": "plate", "s": [2.2, 0.55], "p": [0, 3.45, 2.18], "bg": "#1f2e2b", "fg": "#ebd07a"}
+ ]},
+ {"id": "haminseop", "kind": "statue", "pose": "stand", "size": 1.4, "ph": 2.6, "rot": 180, "at": [0, -254], "name": ["함인섭광장", "Ham In-seop Plaza"], "plate": ["함인섭광장", "HAM IN-SEOP PLAZA"], "about": ["대학본부 앞 중심 광장 함인섭광장이에요. 강원대학교 초대 총장 함인섭 박사의 뜻을 기리는 공간이에요.", "Ham In-seop Plaza in front of the Administration Building, honoring KNU's founding president."]},
+ {"id": "mirae_plaza", "kind": "fountain", "r": 4.5, "at": [-86, -392], "name": ["미래광장 분수대", "Mirae Plaza Fountain"], "about": ["중앙도서관과 천지관 사이 미래광장의 분수대예요. 학생들이 모여 쉬어가는 캠퍼스 중심 광장이에요.", "The fountain at Mirae Plaza between the Central Library and Cheonji Hall."]}
 ];
 
 /* shuttle-route: 교내 셔틀 노선(실제 노선을 따른 정류장). shuttle 고리는 campus.json 차길 마디를 이은 것(school-routes.js가 CampusTraffic[loop]로 읽는다) */
