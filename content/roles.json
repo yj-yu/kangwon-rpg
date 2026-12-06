@@ -279,6 +279,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "festival_crew",
+   "icon": "🎤",
+   "n": "대동제 준비단",
+   "d": "가상의 축제 준비일. 캠퍼스를 돌며 공연과 체육 행사를 준비한다.",
+   "color": "#b45309",
+   "xp": 190,
+   "en": {
+    "n": "Festival Crew",
+    "d": "A fictional festival preparation day: help organize performances and sports."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 안내 동선 점검",
+     "say": "첫 방문객도 길을 찾도록 안내 지도를 준비했다.",
+     "en": {
+      "t": "Check visitor routes at the gate",
+      "say": "You prepare a map so first-time visitors can find their way."
+     }
+    },
+    {
+     "b": "백령아트센터",
+     "t": "백령아트센터에서 공연 준비(E)",
+     "say": "리허설 순서를 확인한다. 마이크보다 긴장한 마음이 먼저 울린다.",
+     "en": {
+      "t": "Prepare the performance at Baekryeong Art Center (E)",
+      "say": "You check the rehearsal schedule. Everyone is a little nervous."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "대운동장에서 체육 행사 준비",
+     "say": "KNU컵을 떠올리며 팀별 응원 구역을 정리한다.",
+     "en": {
+      "t": "Prepare sports activities at the main field",
+      "say": "Inspired by the KNU Cup, you organize cheering areas."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "연적지에서 쉬어 가기",
+     "say": "친구들과 잠시 물가를 바라본다. 축제 준비도 휴식이 필요하다.",
+     "en": {
+      "t": "Take a break at Yeonjeokji",
+      "say": "You watch the water with friends. Even festival crews need a break."
+     }
+    },
+    {
+     "spot": "plaza",
+     "t": "미래광장에서 준비 마무리",
+     "say": "마지막 안내판을 확인했다. 오늘의 축제는 이제 시작이다!",
+     "en": {
+      "t": "Finish preparations at Mirae Plaza",
+      "say": "The last sign is ready. Let the festival begin!"
+     }
+    }
+   ]
   }
  ]
 }
