@@ -389,6 +389,86 @@
     "n": "The Empty Base on the Seoksa Hill",
     "intro": "Below the east gate, on the slope down to Seoksa intersection, there is a patch of land that has stood empty for years. Since the army left it has been school land, a shopping street plan and a courthouse site, at least on paper."
    }
+  },
+  {
+   "id": "gongji",
+   "icon": "☕",
+   "n": "공지천 커피 물길",
+   "intro": "아침마다 캠퍼스까지 물안개를 보내는 공지천은 의암호로 흘러든다. 물길을 따라 내려가면 멀리 아프리카 나라와 맺은 인연, 그리고 이 도시의 오래된 커피 이야기가 나온다.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "area": "^공지천 오른쪽 산책로$"
+     },
+     "n": "공지천 산책로",
+     "t": "강원대 서쪽 비탈 아래로 공지천이 흐른다. 양쪽 둑에 산책로와 자전거길이 나 있어 수업 없는 오후에 의암호까지 내려가기 좋다.",
+     "en": {
+      "n": "Gongjicheon Walk",
+      "t": "Gongjicheon Stream runs below the western slope of campus. Walking paths and a bike lane line both banks, so a free afternoon is enough to follow it down to Uiam Lake."
+     }
+    },
+    {
+     "at": {
+      "c": [
+       -608,
+       787
+      ]
+     },
+     "n": "참전 기념비 이야기",
+     "t": "한국전쟁 때 에티오피아는 황실 근위대에서 뽑은 1,200명 가까운 대대를 1951년에 보냈고, 1953년까지 250번쯤 작전에 나섰다. 1968년 5월 에티오피아 황제가 직접 춘천에 와서 공지천 가 참전 기념비 제막식에 섰다.",
+     "en": {
+      "n": "The Veterans Monument",
+      "t": "During the Korean War, Ethiopia sent a battalion of nearly 1,200 men drawn from its imperial guard in 1951, and it took part in some 250 operations through 1953. In May 1968 the Ethiopian emperor came to Chuncheon himself to unveil the veterans monument by Gongjicheon."
+     }
+    },
+    {
+     "at": {
+      "area": "^공치천 왼쪽 산책로$"
+     },
+     "n": "이디오피아의 집",
+     "t": "같은 해 11월, 기념비 곁에 '이디오피아의 집'이라는 찻집이 문을 열었다. 이름과 현판은 황제가 보내 주었고, 1974년까지 황실 원두를 받아 썼다. 우리나라 첫 원두 볶는 카페로 소개되곤 한다.",
+     "en": {
+      "n": "House of Ethiopia",
+      "t": "That November a cafe called House of Ethiopia opened beside the monument. The emperor sent its name and signboard, and it brewed beans from the imperial court until 1974. It is often described as Korea's first roastery cafe."
+     }
+    },
+    {
+     "at": {
+      "c": [
+       -841,
+       487
+      ]
+     },
+     "n": "이디오피아길",
+     "t": "2004년 춘천은 아디스아바바와 자매도시가 되었고, 2007년 물가에 에티오피아 참전 기념관이 섰다. 2011년에는 이 길 주소가 아예 '이디오피아길'로 바뀌었고, 해마다 가을이면 커피 축제가 열린다.",
+     "en": {
+      "n": "Ethiopia Road",
+      "t": "Chuncheon became a sister city of Addis Ababa in 2004, and an Ethiopian Korean War memorial hall opened by the water in 2007. In 2011 the street address itself was renamed Ethiopia-gil, and a coffee festival now fills it every autumn."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "공지천 가 '이디오피아의 집'은 언제 문을 열었을까요?",
+    "o": [
+     "1951년",
+     "1968년",
+     "2007년"
+    ],
+    "a": 1,
+    "en": {
+     "q": "When did House of Ethiopia by Gongjicheon open?",
+     "o": [
+      "1951",
+      "1968",
+      "2007"
+     ]
+    }
+   },
+   "en": {
+    "n": "Gongjicheon Coffee Stream",
+    "intro": "Gongjicheon, the stream that sends morning mist up to campus, flows into Uiam Lake. Follow it down and you find a bond with a faraway African country and one of the oldest coffee stories in the city."
+   }
   }
  ],
  "finds": [
