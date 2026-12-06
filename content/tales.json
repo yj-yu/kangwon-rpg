@@ -315,6 +315,80 @@
     "n": "The Spring River Basin and the Museum's Righteous Army Room",
     "intro": "Chuncheon is the Chinese-character spelling of the native name Bomnae, the spring river. The campus sits at the foot of Bonguisan, in a round basin where two rivers meet. Start at the museum and end with the story of the basin."
    }
+  },
+  {
+   "id": "oldbase",
+   "icon": "🪖",
+   "n": "석사동 언덕의 빈 부대 터",
+   "intro": "학교 동문 아래, 석사 사거리까지 내려가는 비탈에 오래 비어 있는 땅이 있다. 군부대가 떠난 뒤 학교 터, 상가, 법원 청사 후보로 이름이 바뀐 언덕을 걸어 본다.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "near": "^이룸관\\(BTL\\)$"
+     },
+     "n": "이룸관",
+     "t": "옆 언덕은 2008년 도시계획에서 강원대 시설 부지로 정해졌다. 그런데 십 년이 넘도록 학교 건물은 한 채도 올라가지 않았다. 땅 주인이 국방부였기 때문이다.",
+     "en": {
+      "n": "Irum Hall",
+      "t": "The hillside next door was marked as Kangwon National University land in the 2008 city plan. Over ten years later not a single school building stood there, because the land still belonged to the Ministry of National Defense."
+     }
+    },
+    {
+     "at": {
+      "area": "^옛부대터$"
+     },
+     "n": "옛 부대 터",
+     "t": "여기에는 611 경자동차대대가 있었다. 부대는 2012년에 옮겨 갔고, 2014년에 기름 먹은 흙을 걷어 내는 정화 작업을 했다. 그 뒤로 잡초가 가장 부지런한 입주자다.",
+     "en": {
+      "n": "Old Base Site",
+      "t": "A light vehicle battalion, the 611th, used to sit here. It moved out in 2012, and in 2014 crews dug out and cleaned the oil soaked soil. Since then the weeds have been the most diligent tenants."
+     }
+    },
+    {
+     "at": {
+      "near": "^춘천경찰서 남부지구대$"
+     },
+     "n": "석사 사거리 쪽",
+     "t": "2019년 춘천지방법원과 검찰청이 이 터로 옮기기로 했다. 그런데 동문 쪽이 높고 사거리 쪽이 낮아 땅 높이가 8m쯤 차이 났다. 누가 어느 쪽 땅을 가질지, 평평하게 깎을지를 두고 이야기가 길어졌다.",
+     "en": {
+      "n": "Seoksa Intersection Side",
+      "t": "In 2019 the Chuncheon District Court and the prosecutors' office agreed to move here. But the ground drops about 8 m from the east gate side to the intersection side. Who would take which half, and whether to level it, turned into a long argument."
+     }
+    },
+    {
+     "at": {
+      "near": "^스타트업 큐브$"
+     },
+     "n": "스타트업 큐브",
+     "t": "2020년 맺은 협약은 몇 달 만에 설계가 멈췄고, 2023년 보도에서는 사실상 원점이라고 했다. 학교 창업 건물에서 내려다보면, 언덕은 아직도 다음 주인을 기다리는 중이다.",
+     "en": {
+      "n": "Startup Cube",
+      "t": "The 2020 agreement stalled within months at the design stage, and by 2023 the papers were calling it back to square one. From the school's startup building you can look down at the hill, still waiting for its next owner."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "옛 부대 터에서 동문 쪽과 석사 사거리 쪽 땅 높이 차이는 얼마쯤이었을까요?",
+    "o": [
+     "약 8m",
+     "약 2m",
+     "약 30m"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Roughly how much higher is the east gate end of the old base site than the Seoksa intersection end?",
+     "o": [
+      "About 8 m",
+      "About 2 m",
+      "About 30 m"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Empty Base on the Seoksa Hill",
+    "intro": "Below the east gate, on the slope down to Seoksa intersection, there is a patch of land that has stood empty for years. Since the army left it has been school land, a shopping street plan and a courthouse site, at least on paper."
+   }
   }
  ],
  "finds": [
