@@ -63,3 +63,6 @@
 
 ## 캠퍼스 랜드마크
 - `campus-landmarks.js` + `SCHOOL.landmarks`: 정문, 시계탑, 석탑, 조형물 등 대표 랜드마크를 실제 OSM 자리에. 자세한 것은 `docs/LANDMARKS.md`.
+
+## 2026-12-09 RIG-004 승차 관절 회전 누적 수정
+- 검증된 교통대 f291f16cabbfaaa542252bdc9f30455a8a258e06의 avatar 및 회귀 검사 3개 파일 재사용. 교통대 자체 [QA 48225573487](https://github.com/yj-yu/ut-rpg/actions/runs/48225573487) PC/mobile 모델, 옷장, 키보드/터치 승하차 success. 강원대 기준 f79954a2f524934135c805f1397f6eb0fb60103f의 이전 avatar/browser test 및 Three/loader/남녀 anims GLB 동일 blob 확인. 강원대 실제 GLB/Three를 격리 V8에서 실행: 이전 repeat 0 quaternion drift 0.5366223274177674 실패, 후보 7200 단언 및 3개 JS 구문 통과. 기존 workflow에 새 시험 경로만 추가. 지역 지도/콘텐츠/그래픽/저장/멀티 규격 유지. 자체 전체 CI, Pages, 공개 화면, 실기기 FPS 및 실제 두 클라이언트는 별도 검증. 변경 SHA는 본 문서의 Git 이력 참조.
